@@ -1,0 +1,15 @@
+Case: case_01_small
+Size: 4 x 4
+Fixed numbers: 1..4
+Seed: 11
+
+Legend: '.'=empty, number=fixed numbered cell
+
+Input matrix:
+ 1 .. .. ..
+.. .. .. ..
+ 2  3 .. ..
+ 4 .. .. ..
+
+Expected rule for answer matrix values: 0, -1, -2, ..., -(m*n)+1
+(Each cell value means the step index with negative sign)
